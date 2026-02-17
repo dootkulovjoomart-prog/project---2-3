@@ -1,0 +1,7 @@
+-- database: /home/zhoomart/Desktop/great_62_2_TODO_LIST/db/todo.db
+
+-- Чтобы выполнить весь файл, нажмите кнопку ▷ в правом верхнем углу окна.
+
+SELECT * FROM tasks;
+
+INSERT INTO tasks (task_text) VALUES ("ывыва")
