@@ -1,0 +1,7 @@
+-- database: /home/zhoomart/Desktop/group_62_2_TODO_LIST/db/todo.db
+
+SELECT * FROM tasks;
+
+ALTER TABLE tasks ADD COLUMN  comlpledet INTEGER DEFAULT 0;
+
+
