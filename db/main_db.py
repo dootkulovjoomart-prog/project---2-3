@@ -59,3 +59,9 @@ def delete_task(task_id):
     conn.commit()
     conn.close()
 
+def delet_completed_task():
+    conn = sqlite3.connect(path_db)
+    cursor = conn.cursor()
+    cursor.execute('DELETE FROM tasks WHERE  completed = 1')
+    conn.commit()
+    conn.close()

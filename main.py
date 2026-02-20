@@ -35,6 +35,8 @@ def main(page : ft.Page):
             main_db.update_task(task_id=task_id, new_task_text=task_field.value ,updated_at=updated_at)
             task_field.read_only = True
 
+        
+
 
 
         save_button = ft.IconButton(icon=ft.Icons.SAVE,icon_color=ft.Colors.BLUE ,on_click=save_task)
@@ -69,10 +71,16 @@ def main(page : ft.Page):
         filter_type = filter_value
         load_tasks()
 
+
+    def delet_completed(_):
+            main_db.delet_completed_task()
+            load_tasks()
+
     filter_buttons = ft.Row([
         ft.ElevatedButton('Все задачи ' ,on_click=lambda e : set_filter ('all')),
         ft.ElevatedButton('Не готовые задачи ',on_click=lambda e : set_filter ('uncompleted')),
-        ft.ElevatedButton(' Готовые задачи ',on_click=lambda e : set_filter ('completed'))
+        ft.ElevatedButton(' Готовые задачи ',on_click=lambda e : set_filter ('completed')),
+        ft.ElevatedButton('Удалить готовые задачи',on_click=delet_completed)
 
     ], alignment= ft.MainAxisAlignment.SPACE_EVENLY)
 

@@ -18,3 +18,4 @@ select_task_uncompleted = "SELECT id , task_text , completed , updated_at FROM t
 
 update_task = "UPDATE tasks SET task_text = ? ,  updated_at=? WHERE id = ?"
 delete_task = "DELETE FROM tasks WHERE id = ? "
+delete_task_completed =  "DELETE FROM tasks, completed WHERE id = ? "
